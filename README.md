@@ -74,6 +74,16 @@
 
 ## Запуск
 
+📄 **Пошаговый туториал с бесплатным хостингом:** [`docs/hosting-free.md`](docs/hosting-free.md)
+— где взять токен, куда его положить, как поднять бесплатный сервер Oracle Always Free
+и запустить бота одной командой. Платные варианты и systemd — в [`docs/deploy.md`](docs/deploy.md).
+
+Быстрый старт на чистом Ubuntu-сервере:
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/veberonin/regiffer/arena/01a0831b-regiffer/deploy/bootstrap.sh)
+```
+
 ### Локально
 
 ```bash
