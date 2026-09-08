@@ -1,0 +1,18 @@
+services:
+  bot:
+    build: .
+    container_name: toktosticker
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DB_PATH: /data/regiffer.db
+      WORK_DIR: /tmp/regiffer
+    volumes:
+      - ./data:/data
+    tmpfs:
+      - /tmp/regiffer:size=512m
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

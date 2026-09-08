@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Секреты и данные
+.env
+data/
+*.db
+*.sqlite3
+
+# Временные файлы конвертации
+tmp/
+*.webm
+*.gif
+*.mp4
+!docs/**/*.gif
+
+# IDE / ОС
+.idea/
+.vscode/
+.DS_Store
